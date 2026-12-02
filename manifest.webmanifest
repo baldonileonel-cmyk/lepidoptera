@@ -1,10 +1,18 @@
 {
-  "name": "Lepidoptera · Catálogo fotográfico",
+  "id": "./",
+  "name": "Lepidoptera - Catálogo fotográfico",
   "short_name": "Lepidoptera",
-  "start_url": "./index.html",
+  "description": "Catálogo fotográfico personal de Lepidópteros",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
   "background_color": "#f5f4ed",
   "theme_color": "#183b32",
-  "description": "Catálogo fotográfico personal de Lepidópteros",
-  "icons": []
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
 }
